@@ -1,0 +1,15 @@
+
+# Dépendances Node.js
+node_modules/
+
+# Variables secrètes
+.env
+.env.*
+!.env.example
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers de logs
+npm-debug.log*

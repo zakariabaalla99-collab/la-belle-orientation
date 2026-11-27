@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Administration | La Belle Orientation</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <!-- CONNEXION ADMINISTRATEUR -->
+    <main class="admin-container" id="loginSection">
+
+        <section class="login-card">
+
+            <div class="login-logo">
+                <img src="assets/images/logo.jpg"
+                     alt="La Belle Orientation">
+            </div>
+
+            <p class="login-label">ESPACE SÉCURISÉ</p>
+            <h1>Administration</h1>
+
+            <p class="login-description">
+                Connectez-vous pour gérer les demandes des étudiants.
+            </p>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email"
+                           placeholder="admin@exemple.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password"
+                           placeholder="Votre mot de passe" required>
+                </div>
+
+                <p id="loginMessage" class="message"></p>
+
+                <button type="submit" id="loginButton">
+                    Se connecter
+                </button>
+
+            </form>
+
+            <a href="index.html" class="back-link">
+                ← Retour au site
+            </a>
+
+        </section>
+    </main>
+
+
+    <!-- TABLEAU DE BORD -->
+    <main class="dashboard" id="dashboardSection" hidden>
+
+        <header class="dashboard-header">
+
+            <div class="dashboard-brand">
+                <img src="assets/images/logo.jpg"
+                     alt="Logo">
+
+                <div>
+                    <h1>La Belle Orientation</h1>
+                    <p>Espace administrateur</p>
+                </div>
+            </div>
+
+            
+            <div class="dashboard-actions">
+
+                <button id="exportFilteredButton" class="btn-export">
+                    Exporter la sélection
+                </button>
+
+                <button id="exportAllButton" class="btn-export">
+                    Exporter tout
+                </button>
+
+                <button id="refreshButton" class="btn-secondary">
+                    Actualiser
+                </button>
+
+                <button id="logoutButton" class="btn-logout">
+                    Déconnexion
+                </button>
+
+            </div>
+
+
+        </header>
+
+
+        <section class="dashboard-content">
+
+            <div class="dashboard-heading">
+                <div>
+                    <p class="login-label">GESTION DES CONTACTS</p>
+                    <h2>Tableau de bord</h2>
+                    <p>Suivez et gérez les demandes des étudiants.</p>
+                </div>
+            </div>
+
+
+            <!-- STATISTIQUES -->
+            <div class="stats-grid">
+
+                <article class="stat-card">
+                    <p>Total des demandes</p>
+                    <h3 id="totalCount">0</h3>
+                </article>
+
+                <article class="stat-card">
+                    <p>Nouvelles demandes</p>
+                    <h3 id="newCount">0</h3>
+                </article>
+
+                <article class="stat-card">
+                    <p>En cours</p>
+                    <h3 id="progressCount">0</h3>
+                </article>
+
+                <article class="stat-card">
+                    <p>Terminées</p>
+                    <h3 id="completedCount">0</h3>
+                </article>
+
+            </div>
+
+
+            <!-- LISTE DES DEMANDES -->
+            <section class="requests-section">
+
+                
+            <div class="requests-heading">
+                <div>
+                    <h2>Demandes des étudiants</h2>
+                    <p>Consultez les informations et gérez les dossiers.</p>
+                </div>
+
+                <div class="requests-tools">
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Rechercher un étudiant..."
+                    >
+
+                    <select id="statusFilter">
+                        <option value="Tous">Tous les statuts</option>
+                        <option value="Nouvelle">Nouvelle</option>
+                        <option value="En cours">En cours</option>
+                        <option value="Terminée">Terminée</option>
+                    </select>
+                </div>
+            </div>
+
+
+                <p id="dashboardMessage" class="message"></p>
+
+                <div class="table-container">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Étudiant</th>
+                                <th>Contact</th>
+                                <th>Service</th>
+                                <th>Date</th>
+                                <th>Statut</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="contactsTableBody">
+                            <tr>
+                                <td colspan="6">
+                                    Chargement des demandes...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- FENÊTRE DÉTAILS D'UNE DEMANDE -->
+    <div class="modal-overlay" id="contactModal" hidden>
+
+        <div class="modal-card">
+
+            <div class="modal-header">
+                <div>
+                    <p class="login-label">DOSSIER ÉTUDIANT</p>
+                    <h2>Détails de la demande</h2>
+                </div>
+
+                <button type="button" id="closeModal" class="modal-close">
+                    &times;
+                </button>
+            </div>
+
+            <div class="modal-body">
+
+                <div class="detail-group">
+                    <span>Nom complet</span>
+                    <strong id="detailName">-</strong>
+                </div>
+
+                <div class="detail-group">
+                    <span>Adresse e-mail</span>
+                    <strong id="detailEmail">-</strong>
+                </div>
+
+                <div class="detail-group">
+                    <span>Téléphone / WhatsApp</span>
+                    <strong id="detailPhone">-</strong>
+                </div>
+
+                <div class="detail-group">
+                    <span>Pays de résidence</span>
+                    <strong id="detailCountry">-</strong>
+                </div>
+
+                <div class="detail-group">
+                    <span>Niveau d'études</span>
+                    <strong id="detailLevel">-</strong>
+                </div>
+
+                <div class="detail-group">
+                    <span>Service souhaité</span>
+                    <strong id="detailService">-</strong>
+                </div>
+
+                <div class="detail-group">
+                    <span>Date de la demande</span>
+                    <strong id="detailDate">-</strong>
+                </div>
+
+                <div class="detail-group">
+                    <span>Statut du dossier</span>
+                    <strong id="detailStatus">-</strong>
+                </div>
+
+                <div class="detail-message">
+                    <span>Message de l'étudiant</span>
+                    <p id="detailMessage">-</p>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" id="closeModalButton">
+                    Fermer
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

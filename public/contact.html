@@ -1,0 +1,525 @@
+
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#123B70">
+
+    <title>Contact | La Belle Orientation</title>
+    <meta name="description" content="Contactez La Belle Orientation pour bénéficier d'un accompagnement personnalisé dans votre projet d'études au Maroc ou en France.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* PAGE CONTACT */
+
+        .contact-page {
+            background: var(--background);
+            min-height: 75vh;
+            padding: 75px 0 90px;
+        }
+
+        .contact-page-heading {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 45px;
+        }
+
+        .contact-page-heading h1 {
+            color: var(--navy);
+            font-family: "Playfair Display", serif;
+            font-size: clamp(32px, 5vw, 46px);
+            margin: 12px 0;
+        }
+
+        .contact-page-heading h1 span {
+            color: var(--gold);
+        }
+
+        .contact-page-heading p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .contact-page-grid {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 35px;
+            align-items: start;
+        }
+
+        .contact-sidebar {
+            background: #0C2850;
+            color: white;
+            padding: 35px;
+            border-radius: 16px;
+            min-height: 100%;
+        }
+
+        .contact-sidebar h2 {
+            font-family: "Playfair Display", serif;
+            font-size: 27px;
+            margin-bottom: 15px;
+        }
+
+        .contact-sidebar > p {
+            color: #D5E1F0;
+            font-size: 13px;
+            margin-bottom: 30px;
+        }
+
+        .contact-sidebar-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .contact-sidebar-icon {
+            width: 45px;
+            height: 45px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            border-radius: 10px;
+            background: rgba(255,255,255,0.12);
+            font-size: 20px;
+        }
+
+        .contact-sidebar-item strong {
+            display: block;
+            color: #E8C77E;
+            font-size: 13px;
+            margin-bottom: 3px;
+        }
+
+        .contact-sidebar-item p,
+        .contact-sidebar-item a {
+            color: #E2EAF5;
+            font-size: 12px;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-sidebar-item a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .contact-social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .contact-social-links a {
+            color: white;
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 8px;
+            padding: 9px 13px;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .contact-social-links a:hover {
+            background: white;
+            color: var(--navy);
+        }
+
+        .contact-form-card {
+            background: white;
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form-card h2 {
+            color: var(--navy);
+            font-family: "Playfair Display", serif;
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        .contact-form-card > p {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .contact-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            color: var(--navy);
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px 14px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: #FAFCFF;
+            color: var(--text);
+            font-family: inherit;
+            font-size: 13px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--blue);
+            box-shadow: 0 0 0 3px rgba(37,99,235,0.09);
+        }
+
+        .form-group textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .form-consent {
+            grid-column: 1 / -1;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .form-consent input {
+            margin-top: 4px;
+            accent-color: var(--blue);
+        }
+
+        .contact-submit {
+            grid-column: 1 / -1;
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 13px;
+        }
+
+        .contact-note {
+            grid-column: 1 / -1;
+            color: var(--muted);
+            font-size: 11px;
+            text-align: center;
+        }
+
+        html[dir="rtl"] .contact-sidebar,
+        html[dir="rtl"] .contact-form-card {
+            text-align: right;
+        }
+
+        html[dir="rtl"] .contact-sidebar-item {
+            flex-direction: row;
+        }
+
+        html[dir="rtl"] .form-consent {
+            flex-direction: row;
+        }
+
+        @media (max-width: 760px) {
+            .contact-page {
+                padding: 55px 0 65px;
+            }
+
+            .contact-page-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .contact-sidebar,
+            .contact-form-card {
+                padding: 25px 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .contact-form {
+                grid-template-columns: 1fr;
+            }
+
+            .form-group.full,
+            .form-consent,
+            .contact-submit,
+            .contact-note {
+                grid-column: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="index.html" class="brand">
+                <img src="assets/images/La Belle Orientation.jpeg" alt="La Belle Orientation">
+                <span>
+                    <strong>LA BELLE ORIENTATION</strong>
+                    <small data-i18n="brandSubtitle">VOTRE AVENIR, NOTRE PRIORITÉ</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="index.html" data-i18n="navHome">Accueil</a>
+                <a href="about.html" data-i18n="navAbout">À propos</a>
+                <a href="services.html" data-i18n="navServices">Services</a>
+                <a href="destinations.html" data-i18n="navDestinations">Destinations</a>
+                <a href="packs.html" data-i18n="navPacks">Packs TCF</a>
+                <a href="contact.html" data-i18n="navContact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <select id="languageSelect" aria-label="Choisir la langue">
+                    <option value="fr">FR</option>
+                    <option value="en">EN</option>
+                    <option value="ar">AR</option>
+                </select>
+
+                <a href="https://wa.me/212691544100"
+                   class="nav-cta"
+                   target="_blank"
+                   rel="noopener"
+                   data-i18n="navCTA">
+                    Nous contacter
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- CONTACT PAGE -->
+    <main class="contact-page">
+
+        <div class="container">
+
+            <div class="contact-page-heading">
+                <span class="section-label" data-i18n="contactLabel">
+                    RESTONS EN CONTACT
+                </span>
+
+                <h1 data-i18n="contactTitle">
+                    Construisons ensemble <span>votre avenir</span>
+                </h1>
+
+                <p data-i18n="contactDescription">
+                    Vous avez un projet d'études ? Notre équipe est là pour vous accompagner à chaque étape.
+                </p>
+            </div>
+
+            <div class="contact-page-grid">
+
+                <!-- CONTACT INFORMATION -->
+                <aside class="contact-sidebar">
+
+                    <h2 data-i18n="sidebarTitle">
+                        Parlons de votre projet
+                    </h2>
+
+                    <p data-i18n="sidebarDescription">
+                        Contactez-nous pour obtenir des informations et bénéficier d'un accompagnement adapté à votre situation.
+                    </p>
+
+                    <div class="contact-sidebar-item">
+                        <div class="contact-sidebar-icon">📱</div>
+                        <div>
+                            <strong data-i18n="phoneLabel">Téléphone / WhatsApp</strong>
+                            <a href="https://wa.me/212691544100" target="_blank" rel="noopener">
+                                +212 691 544 100
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-sidebar-item">
+                        <div class="contact-sidebar-icon">📍</div>
+                        <div>
+                            <strong data-i18n="locationLabel">Localisation</strong>
+                            <p data-i18n="locationValue">Taza, Maroc</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-sidebar-item">
+                        <div class="contact-sidebar-icon">🎓</div>
+                        <div>
+                            <strong data-i18n="supportLabel">Notre accompagnement</strong>
+                            <p data-i18n="supportValue">Études au Maroc et en France</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-social-links">
+                        <a href="https://www.instagram.com/labelleorientation/"
+                           target="_blank" rel="noopener">Instagram</a>
+
+                        <a href="https://www.tiktok.com/@labelleorientation"
+                           target="_blank" rel="noopener">TikTok</a>
+                    </div>
+
+                </aside>
+
+                <!-- CONTACT FORM -->
+                <section class="contact-form-card">
+
+                    <h2 data-i18n="formTitle">Envoyez-nous votre demande</h2>
+
+                    <p data-i18n="formDescription">
+                        Remplissez le formulaire. Nous vous contacterons pour discuter de votre projet.
+                    </p>
+
+                    <form class="contact-form" id="contactForm">
+
+                        <div class="form-group">
+                            <label for="fullName" data-i18n="nameLabel">Nom complet *</label>
+                            <input type="text" id="fullName" name="fullName"
+                                   data-i18n-placeholder="namePlaceholder"
+                                   placeholder="Votre nom complet" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" data-i18n="emailLabel">Adresse e-mail *</label>
+                            <input type="email" id="email" name="email"
+                                   data-i18n-placeholder="emailPlaceholder"
+                                   placeholder="exemple@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" data-i18n="phoneFieldLabel">Téléphone / WhatsApp *</label>
+                            <input type="tel" id="phone" name="phone"
+                                   data-i18n-placeholder="phonePlaceholder"
+                                   placeholder="+212 6..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="country" data-i18n="countryLabel">Pays de résidence *</label>
+                            <select id="country" name="country" required>
+                                <option value="" data-i18n="chooseCountry">Choisir un pays</option>
+                                <option value="Maroc" data-i18n="morocco">Maroc</option>
+                                <option value="France" data-i18n="france">France</option>
+                                <option value="Autre" data-i18n="otherCountry">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="level" data-i18n="levelLabel">Niveau d'études *</label>
+                            <select id="level" name="level" required>
+                                <option value="" data-i18n="chooseLevel">Choisir votre niveau</option>
+                                <option value="Baccalauréat" data-i18n="levelBac">Baccalauréat</option>
+                                <option value="Bac+1" data-i18n="levelBac1">Bac+1</option>
+                                <option value="Bac+2" data-i18n="levelBac2">Bac+2</option>
+                                <option value="Bac+3" data-i18n="levelBac3">Bac+3</option>
+                                <option value="Bac+4" data-i18n="levelBac4">Bac+4</option>
+                                <option value="Bac+5" data-i18n="levelBac5">Bac+5</option>
+                                <option value="Autre" data-i18n="otherLevel">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service" data-i18n="serviceLabel">Service souhaité *</label>
+                            <select id="service" name="service" required>
+                                <option value="" data-i18n="chooseService">Choisir un service</option>
+                                <option value="Orientation et choix des études" data-i18n="serviceOrientation">Orientation et choix des études</option>
+                                <option value="Campus France" data-i18n="serviceCampus">Campus France</option>
+                                <option value="Parcoursup" data-i18n="serviceParcoursup">Parcoursup</option>
+                                <option value="ADIUT Maroc" data-i18n="serviceAdiut">ADIUT Maroc</option>
+                                <option value="Préparation TCF" data-i18n="serviceTCF">Préparation TCF</option>
+                                <option value="Préparation entretien" data-i18n="serviceInterview">Préparation entretien</option>
+                                <option value="Dossier visa étudiant" data-i18n="serviceVisa">Dossier visa étudiant</option>
+                                <option value="CV professionnel" data-i18n="serviceCV">Création CV professionnel</option>
+                                <option value="Autre demande" data-i18n="serviceOther">Autre demande</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full">
+                            <label for="message" data-i18n="messageLabel">Votre message *</label>
+                            <textarea id="message" name="message"
+                                      data-i18n-placeholder="messagePlaceholder"
+                                      placeholder="Expliquez-nous votre projet d'études..."
+                                      required></textarea>
+                        </div>
+
+                        <label class="form-consent">
+                            <input type="checkbox" id="consent" required>
+                            <span data-i18n="consentText">
+                                J'accepte que les informations saisies soient utilisées pour répondre à ma demande.
+                            </span>
+                        </label>
+
+                        <button type="submit" class="btn btn-primary contact-submit"
+                                data-i18n="sendButton">
+                            Envoyer ma demande sur WhatsApp
+                        </button>
+
+                        <p class="contact-note" data-i18n="whatsappNote">
+                            Votre demande sera préparée dans WhatsApp. Vous devrez confirmer l'envoi.
+                        </p>
+
+                    </form>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="footer-brand">
+                <img src="assets/images/La Belle Orientation.jpeg" alt="Logo La Belle Orientation">
+                <span>LA BELLE ORIENTATION</span>
+            </a>
+
+            <p data-i18n="footerDescription">
+                Votre avenir, notre priorité. Nous vous accompagnons dans votre projet d'études.
+            </p>
+
+            <div class="footer-links">
+                <a href="index.html" data-i18n="navHome">Accueil</a>
+                <a href="services.html" data-i18n="navServices">Services</a>
+                <a href="contact.html" data-i18n="navContact">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © <span id="currentYear"></span> La Belle Orientation.
+                <span data-i18n="rights">Tous droits réservés.</span>
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/contact.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,553 @@
+
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#123B70">
+    <meta name="description" content="La Belle Orientation vous accompagne dans vos projets d'études au Maroc et en France. Orientation, candidatures, TCF, Parcoursup et visa étudiant.">
+
+    <title>La Belle Orientation | Votre avenir, notre priorité</title>
+
+    <link rel="icon" href="assets/images/logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#accueil" class="brand">
+                <img src="assets/images/logo.jpg" alt="Logo La Belle Orientation">
+                <span>
+                    <strong>LA BELLE</strong>
+                    <strong>ORIENTATION</strong>
+                    <small>VOTRE AVENIR, NOTRE PRIORITÉ</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="#accueil" data-i18n="navHome">Accueil</a>
+                <a href="#apropos" data-i18n="navAbout">À propos</a>
+                <a href="#destinations" data-i18n="navDestinations">Destinations</a>
+                <a href="#services" data-i18n="navServices">Services</a>
+                <a href="#packs" data-i18n="navPacks">Nos packs</a>
+                <a href="#contact" data-i18n="navContact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <select id="languageSelect" aria-label="Choisir la langue">
+                    <option value="fr">FR</option>
+                    <option value="ar">AR</option>
+                    <option value="en">EN</option>
+                </select>
+
+                <a href="https://wa.me/212691544100"
+                   target="_blank"
+                   rel="noopener"
+                   class="nav-cta"
+                   data-i18n="navButton">
+                    Nous contacter
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="accueil">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="hero-label" data-i18n="heroLabel">
+                    VOTRE AVENIR COMMENCE ICI
+                </span>
+
+                <h1 data-i18n="heroTitle">
+                    Construisez votre avenir,
+                    <span>nous vous accompagnons.</span>
+                </h1>
+
+                <p data-i18n="heroDescription">
+                    Donnez vie à votre projet d'études au Maroc ou en France.
+                    De l'orientation jusqu'à la réalisation de votre projet,
+                    nous sommes à vos côtés.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary" data-i18n="heroButton1">
+                        Découvrir nos services →
+                    </a>
+
+                    <a href="https://wa.me/212691544100"
+                       target="_blank"
+                       rel="noopener"
+                       class="btn btn-outline"
+                       data-i18n="heroButton2">
+                        Parlons de votre projet
+                    </a>
+                </div>
+
+                <div class="hero-trust">
+                    <span>✓ <span data-i18n="trust1">Orientation personnalisée</span></span>
+                    <span>✓ <span data-i18n="trust2">Accompagnement complet</span></span>
+                    <span>✓ <span data-i18n="trust3">Maroc & France</span></span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="intro section" id="apropos">
+            <div class="container intro-grid">
+
+                <div class="intro-logo">
+                    <img src="assets/images/La Belle Orientation.jpeg" alt="La Belle Orientation">
+                    <span data-i18n="introCaption">
+                        Votre avenir, notre priorité.
+                    </span>
+                </div>
+
+                <div class="intro-text">
+                    <span class="section-label" data-i18n="introLabel">
+                        QUI SOMMES-NOUS ?
+                    </span>
+
+                    <h2 data-i18n="introTitle">
+                        Chaque étudiant mérite
+                        <span>un avenir à sa mesure.</span>
+                    </h2>
+
+                    <p data-i18n="introDescription">
+                        La Belle Orientation est une agence d'accompagnement
+                        éducatif qui aide les étudiants à construire leur
+                        parcours universitaire au Maroc et en France.
+                    </p>
+
+                    <p data-i18n="introDescription2">
+                        Nous vous accompagnons dans vos démarches,
+                        vos candidatures, vos préparations et vos projets
+                        d'études, à chaque étape de votre parcours.
+                    </p>
+
+                    <a href="#contact" class="text-link" data-i18n="introButton">
+                        En savoir plus →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DESTINATIONS -->
+        <section class="destinations section" id="destinations">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label" data-i18n="destinationLabel">
+                        NOS DESTINATIONS
+                    </span>
+
+                    <h2 data-i18n="destinationTitle">
+                        Où souhaitez-vous <span>étudier ?</span>
+                    </h2>
+
+                    <p data-i18n="destinationDescription">
+                        Nous vous aidons à choisir le parcours qui correspond
+                        à vos ambitions.
+                    </p>
+                </div>
+
+                <div class="destination-grid">
+
+                    <article class="destination-card france">
+                        <div class="destination-content">
+                            <span class="destination-flag">🇫🇷</span>
+                            <h3 data-i18n="franceTitle">Étudier en France</h3>
+                            <p data-i18n="franceDescription">
+                                Découvrez les universités, grandes écoles
+                                et formations adaptées à votre projet.
+                            </p>
+                            <a href="#services" data-i18n="discover">
+                                Découvrir →
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="destination-card morocco">
+                        <div class="destination-content">
+                            <span class="destination-flag">🇲🇦</span>
+                            <h3 data-i18n="moroccoTitle">Étudier au Maroc</h3>
+                            <p data-i18n="moroccoDescription">
+                                Explorez les possibilités de formation
+                                et d'orientation universitaire au Maroc.
+                            </p>
+                            <a href="#services" data-i18n="discover">
+                                Découvrir →
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services section" id="services">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label" data-i18n="servicesLabel">
+                        NOS EXPERTISES
+                    </span>
+
+                    <h2 data-i18n="servicesTitle">
+                        Un accompagnement <span>à chaque étape.</span>
+                    </h2>
+
+                    <p data-i18n="servicesDescription">
+                        Des solutions adaptées pour préparer et réaliser
+                        votre projet d'études.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <div class="service-icon">🎓</div>
+                        <h3 data-i18n="service1Title">Orientation universitaire</h3>
+                        <p data-i18n="service1Description">
+                            Choix des formations, filières, écoles et universités.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🇫🇷</div>
+                        <h3 data-i18n="service2Title">Campus France</h3>
+                        <p data-i18n="service2Description">
+                            Constitution du dossier et préparation de l'entretien.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">📚</div>
+                        <h3 data-i18n="service3Title">Parcoursup</h3>
+                        <p data-i18n="service3Description">
+                            Accompagnement dans les candidatures et le dossier.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🗣️</div>
+                        <h3 data-i18n="service4Title">Préparation TCF</h3>
+                        <p data-i18n="service4Description">
+                            Préparation linguistique selon votre niveau et vos objectifs.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">💼</div>
+                        <h3 data-i18n="service5Title">CV professionnel</h3>
+                        <p data-i18n="service5Description">
+                            Création de CV adaptés à vos candidatures universitaires.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🏛️</div>
+                        <h3 data-i18n="service6Title">ADIUT et universités</h3>
+                        <p data-i18n="service6Description">
+                            Préparation aux entretiens et accompagnement des candidatures.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🛂</div>
+                        <h3 data-i18n="service7Title">Dossier visa étudiant</h3>
+                        <p data-i18n="service7Description">
+                            Préparation et vérification des documents nécessaires.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🤝</div>
+                        <h3 data-i18n="service8Title">Suivi personnalisé</h3>
+                        <p data-i18n="service8Description">
+                            Un accompagnement tout au long de votre parcours.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PACKS TCF -->
+        <section class="packs section" id="packs">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label" data-i18n="packsLabel">
+                        NOS FORMULES
+                    </span>
+
+                    <h2 data-i18n="packsTitle">
+                        Préparez votre <span>TCF avec nous.</span>
+                    </h2>
+
+                    <p data-i18n="packsDescription">
+                        Deux formules de préparation selon votre objectif linguistique.
+                    </p>
+                </div>
+
+                <div class="packs-grid">
+
+                    <article class="pack-card">
+                        <span class="pack-tag" data-i18n="pack1Tag">
+                            FORMULE 1
+                        </span>
+
+                        <h3>TCF A1 – B2</h3>
+
+                        <p data-i18n="pack1Description">
+                            Une préparation progressive des niveaux A1,
+                            A2, B1 et B2.
+                        </p>
+
+                        <div class="levels">
+                            <span>A1</span>
+                            <span>A2</span>
+                            <span>B1</span>
+                            <span>B2</span>
+                        </div>
+
+                        <a href="https://wa.me/212691544100?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20le%20pack%20TCF%20A1-B2."
+                           target="_blank"
+                           rel="noopener"
+                           class="btn btn-primary"
+                           data-i18n="packButton">
+                            Demander des informations
+                        </a>
+                    </article>
+
+                    <article class="pack-card featured">
+                        <span class="pack-tag" data-i18n="pack2Tag">
+                            FORMULE 2
+                        </span>
+
+                        <h3>TCF A1 – C2</h3>
+
+                        <p data-i18n="pack2Description">
+                            Une préparation complète des niveaux A1,
+                            A2, B1, B2, C1 et C2.
+                        </p>
+
+                        <div class="levels">
+                            <span>A1</span>
+                            <span>A2</span>
+                            <span>B1</span>
+                            <span>B2</span>
+                            <span>C1</span>
+                            <span>C2</span>
+                        </div>
+
+                        <a href="https://wa.me/212691544100?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20le%20pack%20TCF%20A1-C2."
+                           target="_blank"
+                           rel="noopener"
+                           class="btn btn-primary"
+                           data-i18n="packButton">
+                            Demander des informations
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="process section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label" data-i18n="processLabel">
+                        NOTRE MÉTHODE
+                    </span>
+
+                    <h2 data-i18n="processTitle">
+                        Votre projet, étape <span>par étape.</span>
+                    </h2>
+                </div>
+
+                <div class="process-grid">
+                    <article>
+                        <span>01</span>
+                        <h3 data-i18n="step1Title">Échange</h3>
+                        <p data-i18n="step1Description">
+                            Comprendre votre profil et vos ambitions.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span>02</span>
+                        <h3 data-i18n="step2Title">Orientation</h3>
+                        <p data-i18n="step2Description">
+                            Identifier les formations adaptées.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span>03</span>
+                        <h3 data-i18n="step3Title">Préparation</h3>
+                        <p data-i18n="step3Description">
+                            Préparer vos dossiers et vos entretiens.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span>04</span>
+                        <h3 data-i18n="step4Title">Accompagnement</h3>
+                        <p data-i18n="step4Description">
+                            Vous accompagner dans la suite de votre projet.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <div class="container contact-grid">
+
+                <div class="contact-info">
+                    <span class="section-label" data-i18n="contactLabel">
+                        CONTACTEZ-NOUS
+                    </span>
+
+                    <h2 data-i18n="contactTitle">
+                        Votre avenir commence par <span>un échange.</span>
+                    </h2>
+
+                    <p data-i18n="contactDescription">
+                        Vous avez un projet d'études ? Parlons ensemble
+                        de votre avenir et des possibilités qui s'offrent à vous.
+                    </p>
+
+                    <div class="contact-detail">
+                        <span>📍</span>
+                        <div>
+                            <strong data-i18n="cityLabel">Ville</strong>
+                            <p>Taza, Maroc</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>📞</span>
+                        <div>
+                            <strong data-i18n="phoneLabel">Téléphone / WhatsApp</strong>
+                            <p>+212 691 544 100</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>✉️</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>labelleorientation1@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/212691544100"
+                       target="_blank"
+                       rel="noopener"
+                       class="btn btn-primary"
+                       data-i18n="contactButton">
+                        Contacter sur WhatsApp
+                    </a>
+                </div>
+
+                <div class="social-panel">
+                    <h3 data-i18n="socialTitle">Retrouvez-nous sur les réseaux</h3>
+
+                    <p data-i18n="socialDescription">
+                        Scannez les QR codes pour nous rejoindre.
+                    </p>
+
+                    <div class="qr-grid">
+
+                        <a class="qr-card"
+                           href="https://wa.me/212691544100"
+                           target="_blank" rel="noopener">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fwa.me%2F212691544100"
+                                 alt="QR code WhatsApp">
+                            <strong>WhatsApp</strong>
+                        </a>
+
+                        <a class="qr-card"
+                           href="https://www.instagram.com/labelleorientation/"
+                           target="_blank" rel="noopener">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fwww.instagram.com%2Flabelleorientation%2F"
+                                 alt="QR code Instagram">
+                            <strong>Instagram</strong>
+                        </a>
+
+                        <a class="qr-card"
+                           href="https://www.tiktok.com/@labelleorientation"
+                           target="_blank" rel="noopener">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fwww.tiktok.com%2F%40labelleorientation"
+                                 alt="QR code TikTok">
+                            <strong>TikTok</strong>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#accueil" class="footer-brand">
+                <img src="assets\images/logo.jpg" alt="Logo">
+                <span>LA BELLE ORIENTATION</span>
+            </a>
+
+            <p data-i18n="footerText">
+                Votre avenir, notre priorité.
+            </p>
+
+            <div class="footer-links">
+                <a href="https://www.instagram.com/labelleorientation/" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://www.tiktok.com/@labelleorientation" target="_blank" rel="noopener">TikTok</a>
+                <a href="https://wa.me/212691544100" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+
+            <p class="copyright">
+                © <span id="currentYear"></span> La Belle Orientation.
+                <span data-i18n="copyright">Tous droits réservés.</span>
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
