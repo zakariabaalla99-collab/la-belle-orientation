@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const WHATSAPP_NUMBER = "212691544100";
 
     // URL de notre backend
-    const API_URL = "http://localhost:3000/api/contacts";
+    const API_URL = `${window.location.origin}/api/contacts`;
 
     // Éléments HTML
     const languageSelect = document.getElementById("languageSelect");

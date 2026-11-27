@@ -13,3 +13,7 @@ Thumbs.db
 
 # Fichiers de logs
 npm-debug.log*
+
+# Cloudflare Wrangler
+.wrangler/
+.dev.vars

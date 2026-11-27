@@ -12,7 +12,7 @@ const SUPABASE_URL = "https://fmrkwjvcwrzbkxjzhcnn.supabase.co";
 // Garde ici ta clé publique déjà configurée.
 const SUPABASE_PUBLIC_KEY = "sb_publishable_1w_eB6LqH20QhIJF9b9pKQ_7h91W9GI";
 
-const API_URL = "http://localhost:3000/api";
+const API_URL = `${window.location.origin}/api`;
 
 const supabaseClient = window.supabase.createClient(
     SUPABASE_URL,
