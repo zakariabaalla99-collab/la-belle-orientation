@@ -1008,3 +1008,32 @@ html[dir="rtl"] .destination-content {
         max-width: 380px;
     }
 }
+
+/* BOUTON FORMULAIRE - MISE EN VALEUR */
+
+.btn-form {
+    box-shadow: 0 0 0 rgba(212, 167, 70, 0);
+    animation: formPulse 2.5s infinite;
+}
+
+.btn-form:hover {
+    background: #AD8534;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 22px rgba(212, 167, 70, 0.35);
+}
+
+@keyframes formPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 rgba(212, 167, 70, 0);
+    }
+
+    50% {
+        box-shadow: 0 0 15px rgba(212, 167, 70, 0.45);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-form {
+        animation: none;
+    }
+}
